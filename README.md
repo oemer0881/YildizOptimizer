@@ -8,7 +8,7 @@
 
 ## Funktionen
 
-**217 Optionen** mit animiertem Start, Suche, Status-Anzeige und speicherbaren Profilen, Update-Hinweis, Suche über alle Seiten und wählbarer Akzentfarbe.
+**217 Optionen** mit animiertem Start, Status-Anzeige und speicherbaren Profilen, Update-Hinweis, Suche über alle Seiten und wählbarer Akzentfarbe.
 
 | Bereich | Inhalt |
 |---|---|
