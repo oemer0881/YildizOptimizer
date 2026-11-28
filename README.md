@@ -35,7 +35,7 @@
 
 > Die EXE ist nicht signiert, deshalb kann Windows SmartScreen beim ersten Start warnen.
 
-Aktuelle Version: **0.9.0**
+Aktuelle Version: **0.9.1**
 
 ## Sicherheit
 - Originalwerte landen in `%LOCALAPPDATA%\YildizOptimizer\backup.json`
