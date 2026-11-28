@@ -8,7 +8,7 @@
 
 ## Funktionen
 
-**153 Optionen** mit animiertem Start, Suche, Status-Anzeige und speicherbaren Profilen und Update-Hinweis.
+**217 Optionen** mit animiertem Start, Suche, Status-Anzeige und speicherbaren Profilen, Update-Hinweis, Suche über alle Seiten und wählbarer Akzentfarbe.
 
 | Bereich | Inhalt |
 |---|---|
@@ -35,7 +35,7 @@
 
 > Die EXE ist nicht signiert, deshalb kann Windows SmartScreen beim ersten Start warnen.
 
-Aktuelle Version: **0.8.0**
+Aktuelle Version: **0.9.0**
 
 ## Sicherheit
 - Originalwerte landen in `%LOCALAPPDATA%\YildizOptimizer\backup.json`
