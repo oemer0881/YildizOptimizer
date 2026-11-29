@@ -1,54 +1,57 @@
 <p align="center"><img src="assets/banner.svg" alt="Yildiz Optimizer" width="100%"></p>
 
+<p align="center">**English** · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [Français](README.fr.md) · [Español](README.es.md)</p>
+
 <p align="center">
 <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6" alt="Windows">
 <img src="https://img.shields.io/badge/PowerShell-WPF-5391FE" alt="PowerShell">
 <img src="https://img.shields.io/badge/Status-Beta-orange" alt="Status">
 </p>
 
-## Funktionen
+## Features
 
-**217 Optionen** mit animiertem Start, Status-Anzeige und speicherbaren Profilen, Update-Hinweis, Suche über alle Seiten und wählbarer Akzentfarbe.
+**217 options** with an animated intro, optimisation score, savable profiles, update notice, search across all pages and selectable accent colours. App languages: **English, German, Turkish**.
 
-| Bereich | Inhalt |
+| Area | Contents |
 |---|---|
-| Start | 1-Klick-Optimierung, Optimierungs-Stand und Live-Anzeige für CPU, RAM, Datenträger |
-| System | Hardware, Treiber, RAM-Takt, Datenträgerzustand |
-| Autostart | Programme beim Start an- und ausschalten |
-| Check | PC-Prüfung mit Empfehlungen zu Bildschirm, RAM, Speicher und mehr |
-| Prozesse | Speicherfresser anzeigen und beenden |
-| Booster | Spiele mit hoher Priorität und Höchstleistung starten |
-| Speicher | Cache-Größen und größte Dateien anzeigen |
-| Netzwerk | Ping messen, DNS-Server wechseln |
-| Reparatur | Systemdateien, Windows-Abbild, Netzwerk, Drucker, Uhrzeit und mehr mit einem Klick prüfen |
-| Deinstallieren | Alle Programme nach Größe sortiert, mit Filter und Entfernen-Knopf |
-| Verlauf | Jede Änderung des Optimizers einzeln zurücknehmen |
-| Updates | Neue Programmversionen finden und installieren (winget) |
-| Dienste | Unnötige Hintergrunddienste abschalten und wiederherstellen |
-| Duplikate | Doppelte Dateien finden und in den Papierkorb legen |
-| Treiber | Alter der Gerätetreiber und Links zu den Herstellern |
-| Timer | PC zeitgesteuert herunterfahren, Neustart ins BIOS |
-| Gaming | Spielmodus, Game DVR, Maus, Tasten-Popups, Energieplan, HAGS |
-| Datenschutz | Werbe-ID, Feedback, Eingabedaten, Websuche, Diagnosedaten |
-| Windows | Werbung, Vorschläge, stille Installationen, Schnellstart |
-| Design | Dark Mode, Effekte, Explorer, Taskleiste |
-| Debloat | Vorinstallierte Apps gezielt entfernen |
-| Reinigung | Temp, Caches, Papierkorb, Update-Reste, TRIM, Wiederherstellungspunkt |
-| Tools | Systemwerkzeuge, SFC, DISM, Netzwerk-Reset |
-| Programme | Beliebte Programme per winget installieren |
+| Home | 1-click optimisation, score and live CPU, RAM and drive graphs |
+| Check | PC check with tips on display, RAM, storage and more |
+| System | Hardware, driver, RAM speed, drive health |
+| Booster | Start games with high priority and high performance |
+| Gaming | Game Mode, Game DVR, mouse, key popups, power plan, HAGS |
+| Privacy | Advertising ID, feedback, input data, web search, diagnostics |
+| Windows | Ads, suggestions, silent installs, Edge, fast startup |
+| Appearance | Dark mode, effects, Explorer, taskbar |
+| Debloat | Remove preinstalled apps selectively |
+| Cleanup | Temp, caches, Recycle Bin, update leftovers, TRIM, restore point |
+| Startup | Turn startup programs on and off |
+| Storage | Cache sizes and largest files |
+| Processes | See and end memory hogs |
+| Network | Measure ping, change DNS server |
+| Repair | System files, Windows image, network, printer, clock and more |
+| Uninstall | All programs sorted by size |
+| History | Undo every change one by one |
+| Updates | Find and install new program versions (winget) |
+| Services | Turn off unneeded services and restore them |
+| Duplicates | Find duplicate files and move them to the Recycle Bin |
+| Drivers | Driver age and links to the makers |
+| Apps | Install popular programs with winget |
+| Tools | Quick access to Windows tools |
+| Timer | Scheduled shutdown, restart into BIOS |
 
-## Download & Start
-1. [**Neueste Version herunterladen**](https://github.com/oemer0881/YildizOptimizer/releases/latest)
-2. `YildizOptimizer.exe` doppelklicken
+## Download & Run
+1. [**Download the latest version**](https://github.com/oemer0881/YildizOptimizer/releases/latest)
+2. Double-click `YildizOptimizer.exe`
+3. Choose your language on first start (change it any time at the top left)
 
-> Die EXE ist nicht signiert, deshalb kann Windows SmartScreen beim ersten Start warnen.
+> The EXE is not signed, so Windows SmartScreen may warn you on first start.
 
-Aktuelle Version: **0.11.0**
+Current version: **0.12.0**
 
-## Sicherheit
-- Originalwerte landen in `%LOCALAPPDATA%\YildizOptimizer\backup.json`
-- **Rückgängig** stellt Einstellungen und Energieplan wieder her
-- Gelöschte Dateien und entfernte Apps stellt Rückgängig nicht wieder her (Apps ggf. über den Microsoft Store)
-- Defender, Firewall und Windows Update bleiben unangetastet
+## Safety
+- Original values are saved in `%LOCALAPPDATA%\YildizOptimizer\backup.json`
+- **Undo** restores settings and the power plan
+- Deleted files and removed apps are not brought back by Undo (apps may be available in the Microsoft Store)
+- Defender, Firewall and Windows Update are left alone
 
-> Wie viel FPS dazukommen, hängt vom PC und Spiel ab. Oft ist der Unterschied durch Windows-Einstellungen klein.
+> How many FPS you gain depends on your PC and game. Often the difference from Windows settings is small.
