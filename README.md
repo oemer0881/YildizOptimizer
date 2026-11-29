@@ -23,6 +23,11 @@
 | Reparatur | Systemdateien, Windows-Abbild, Netzwerk, Drucker, Uhrzeit und mehr mit einem Klick prüfen |
 | Deinstallieren | Alle Programme nach Größe sortiert, mit Filter und Entfernen-Knopf |
 | Verlauf | Jede Änderung des Optimizers einzeln zurücknehmen |
+| Updates | Neue Programmversionen finden und installieren (winget) |
+| Dienste | Unnötige Hintergrunddienste abschalten und wiederherstellen |
+| Duplikate | Doppelte Dateien finden und in den Papierkorb legen |
+| Treiber | Alter der Gerätetreiber und Links zu den Herstellern |
+| Timer | PC zeitgesteuert herunterfahren, Neustart ins BIOS |
 | Gaming | Spielmodus, Game DVR, Maus, Tasten-Popups, Energieplan, HAGS |
 | Datenschutz | Werbe-ID, Feedback, Eingabedaten, Websuche, Diagnosedaten |
 | Windows | Werbung, Vorschläge, stille Installationen, Schnellstart |
@@ -38,7 +43,7 @@
 
 > Die EXE ist nicht signiert, deshalb kann Windows SmartScreen beim ersten Start warnen.
 
-Aktuelle Version: **0.10.0**
+Aktuelle Version: **0.11.0**
 
 ## Sicherheit
 - Originalwerte landen in `%LOCALAPPDATA%\YildizOptimizer\backup.json`
