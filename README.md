@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/banner.svg" alt="Yildiz Optimizer" width="100%"></p>
 
-<p align="center">**English** · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [Français](README.fr.md) · [Español](README.es.md)</p>
+<p align="center"><b>🇬🇧 English</b> &nbsp;·&nbsp; <a href="README.de.md">🇩🇪 German</a> &nbsp;·&nbsp; <a href="README.tr.md">🇹🇷 Turkish</a> &nbsp;·&nbsp; <a href="README.fr.md">🇫🇷 French</a> &nbsp;·&nbsp; <a href="README.es.md">🇪🇸 Spanish</a></p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6" alt="Windows">
@@ -40,13 +40,14 @@
 | Timer | Scheduled shutdown, restart into BIOS |
 
 ## Download & Run
-1. [**Download the latest version**](https://github.com/oemer0881/YildizOptimizer/releases/latest)
-2. Double-click `YildizOptimizer.exe`
-3. Choose your language on first start (change it any time at the top left)
+1. [**Download the installer**](https://github.com/oemer0881/YildizOptimizer/releases/latest/download/YildizOptimizer-Setup.exe)
+2. Run it, no admin rights needed (or use the [portable version](https://github.com/oemer0881/YildizOptimizer/releases/latest/download/YildizOptimizer.exe))
+3. Choose your language when the app opens
+4. When a new version is out, the app asks whether to install it
 
-> The EXE is not signed, so Windows SmartScreen may warn you on first start.
+> The files are not signed, so Windows SmartScreen may warn you on first start.
 
-Current version: **0.12.0**
+Current version: **0.13.0**
 
 ## Safety
 - Original values are saved in `%LOCALAPPDATA%\YildizOptimizer\backup.json`

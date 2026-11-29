@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/banner.svg" alt="Yildiz Optimizer" width="100%"></p>
 
-<p align="center">[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · **Français** · [Español](README.es.md)</p>
+<p align="center"><a href="README.md">🇬🇧 English</a> &nbsp;·&nbsp; <a href="README.de.md">🇩🇪 German</a> &nbsp;·&nbsp; <a href="README.tr.md">🇹🇷 Turkish</a> &nbsp;·&nbsp; <b>🇫🇷 French</b> &nbsp;·&nbsp; <a href="README.es.md">🇪🇸 Spanish</a></p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6" alt="Windows">
@@ -40,13 +40,14 @@
 | Timer | Arrêt programmé, redémarrage vers le BIOS |
 
 ## Téléchargement et lancement
-1. [**Télécharger la dernière version**](https://github.com/oemer0881/YildizOptimizer/releases/latest)
-2. Double-cliquer sur `YildizOptimizer.exe`
-3. Choisir la langue au premier lancement (modifiable en haut à gauche)
+1. [**Télécharger l'installateur**](https://github.com/oemer0881/YildizOptimizer/releases/latest/download/YildizOptimizer-Setup.exe)
+2. L'exécuter, sans droits administrateur (ou utiliser la [version portable](https://github.com/oemer0881/YildizOptimizer/releases/latest/download/YildizOptimizer.exe))
+3. Choisir la langue à l'ouverture
+4. Quand une nouvelle version sort, l'application propose de l'installer
 
-> L'EXE n'est pas signé : Windows SmartScreen peut afficher un avertissement au premier lancement.
+> Les fichiers ne sont pas signés : Windows SmartScreen peut afficher un avertissement au premier lancement.
 
-Version actuelle: **0.12.0**
+Version actuelle: **0.13.0**
 
 ## Sécurité
 - Les valeurs d'origine sont enregistrées dans `%LOCALAPPDATA%\YildizOptimizer\backup.json`

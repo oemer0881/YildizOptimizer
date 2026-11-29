@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/banner.svg" alt="Yildiz Optimizer" width="100%"></p>
 
-<p align="center">[English](README.md) · [Deutsch](README.de.md) · **Türkçe** · [Français](README.fr.md) · [Español](README.es.md)</p>
+<p align="center"><a href="README.md">🇬🇧 English</a> &nbsp;·&nbsp; <a href="README.de.md">🇩🇪 German</a> &nbsp;·&nbsp; <b>🇹🇷 Turkish</b> &nbsp;·&nbsp; <a href="README.fr.md">🇫🇷 French</a> &nbsp;·&nbsp; <a href="README.es.md">🇪🇸 Spanish</a></p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6" alt="Windows">
@@ -40,13 +40,14 @@
 | Zamanlayıcı | Zamanlı kapatma, BIOS'a yeniden başlatma |
 
 ## İndir ve Çalıştır
-1. [**Son sürümü indir**](https://github.com/oemer0881/YildizOptimizer/releases/latest)
-2. `YildizOptimizer.exe` dosyasına çift tıkla
-3. İlk açılışta dilini seç (sol üstten her zaman değiştirilebilir)
+1. [**Yükleyiciyi indir**](https://github.com/oemer0881/YildizOptimizer/releases/latest/download/YildizOptimizer-Setup.exe)
+2. Çalıştır, yönetici hakkı gerekmez (veya [taşınabilir sürümü](https://github.com/oemer0881/YildizOptimizer/releases/latest/download/YildizOptimizer.exe) kullan)
+3. Uygulama açılırken dilini seç
+4. Yeni sürüm çıkınca uygulama kurmak isteyip istemediğini sorar
 
-> EXE imzalı değildir, bu yüzden Windows SmartScreen ilk açılışta uyarabilir.
+> Dosyalar imzalı değildir, bu yüzden Windows SmartScreen ilk açılışta uyarabilir.
 
-Güncel sürüm: **0.12.0**
+Güncel sürüm: **0.13.0**
 
 ## Güvenlik
 - Özgün değerler `%LOCALAPPDATA%\YildizOptimizer\backup.json` dosyasına kaydedilir
